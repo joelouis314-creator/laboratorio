@@ -1,0 +1,8 @@
+INSTALACIÓN
+1. Descomprime el ZIP. En GitHub crea un repositorio público laboratorio-armonico.
+2. Add file > Upload files. Sube los cinco archivos de la aplicación (index.html, sw.js, manifest.webmanifest y los dos PNG) directamente a la raíz. Commit changes.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save. Espera el enlace publicado.
+4. iPhone: abre el enlace en Safari, Compartir > Añadir a pantalla de inicio. Abre desde el icono con conexión y espera el indicador offline.
+5. Windows: abre el enlace en Edge y usa el menú Aplicaciones > Instalar este sitio como aplicación.
+6. Prueba en modo avión. El audio requiere pulsar Escuchar. Las digitaciones se leen de sexta a primera cuerda; x significa no tocar. Son posiciones calculadas, no digitaciones verificadas físicamente.
+El almacenamiento es local a cada dispositivo y puede borrarse si se eliminan datos del navegador. No hay sincronización.
